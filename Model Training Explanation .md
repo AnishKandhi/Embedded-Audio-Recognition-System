@@ -4,7 +4,10 @@
 2. The discrete-time signal is converted into a frequency-domain mel-spectrogram through a Fourier Transform
 3. The mel-spectrogram is converted into decibels to normalize power values
 4. The 2D CNN is trained on the 2D mel-spectograms
+   
+<img width="679" height="706" alt="image" src="https://github.com/user-attachments/assets/d57f3a9e-41ab-436a-8c14-27f036c575a7" />
 
+Image of the pipeline above.
 
 <img width="1056" height="521" alt="image" src="https://github.com/user-attachments/assets/1beb5c59-3257-4f95-9c5d-fa6c959530b6" />
 
@@ -12,6 +15,9 @@ The Python Librosa library was used to process the .wav files and extract the ar
 library was also used to create the mel-spectrogram from the audio buffer. For the conversion, I passed in parameters like the sampling rate of 16000 Hz 
 64 mels (groups of samples), 512 samples per mel, and a hop length of 256 (we move 256 samples over after the Fourier Transform on each mel, so the mels will overlap).
 In summary, the Short-Time Fourier Transform uses a divide-and-conquer approach. 
+
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/e9a4686c-fff5-43de-9bf9-69efbb50b1a7" />
+Here is how the Short-Time Fourier Transform helps create mel-spectrograms, shifting from voltage vs. time to frequency vs. time.
 
 <img width="756" height="746" alt="image" src="https://github.com/user-attachments/assets/200ebed3-4187-43b8-8b34-a70dcbb3c253" />
 
